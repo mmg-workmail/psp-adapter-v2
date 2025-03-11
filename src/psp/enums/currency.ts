@@ -8,7 +8,7 @@ export enum Currency {
     TRX = 'TRX',
     BNB = 'BNB',
 
-    USDT_TRC20 = 'USDT TRC20',
-    USDT_ERC20 = 'USDT ERC20',
-    USDT_BEP20 = 'USDT BEP20',
+    USDT_TRC20 = 'USDT-TRC20',
+    USDT_ERC20 = 'USDT-ERC20',
+    USDT_BEP20 = 'USDT-BEP20',
 }
